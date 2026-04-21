@@ -1,0 +1,117 @@
+
+.static-nav {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.static-nav-login-button {
+  padding: 10px 30px;
+  background-color: #ffffff;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0px 0px 5px black;
+}
+
+.static-main-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  flex: 1;
+}
+
+.filmder-title {
+  font-size: 128px;
+  color: #fff;
+  margin: auto;
+}
+
+.filmder-description {
+  font-size: 24px;
+  color: #fff;
+  margin: auto;
+}
+
+.bottom-buttons-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4rem;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem 0px;
+  position: relative;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.download-button,
+.login-button {
+  display: inline-block;
+  padding: 15px 40px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 16px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  min-width: 150px;
+}
+
+.download-button {
+  background: #fff;
+  color: rgb(0, 0, 0);
+}
+
+.login-button {
+  background: #fff;
+  color: rgb(0, 0, 0);
+}
+
+.download-button:hover,
+.login-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.platforms-text {
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+  color: #b3b3b3;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .center-buttons-container.horizontal {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .button-group {
+    width: 100%;
+  }
+}
+
+.dashboard-full-screen {
+    width: 100%;
+    height: 100%;
+    background: transparent; 
+    padding: 20px;
+    box-sizing: border-box;
+}
